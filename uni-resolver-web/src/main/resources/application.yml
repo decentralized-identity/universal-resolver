@@ -38,6 +38,7 @@ uniresolver:
     - pattern: "^(did:mst:.+)$"
       url: ${uniresolver_web_driver_url_did_mst:http://driver-did-mst:8080/}
       testIdentifiers:
+        - did:mst:0x0a4A55f9899f5Ec4e48892e0202A1A5bcEd5fD0E
         - did:mst:testnet:0x3b0BC51Ab9De1e5B7B6E34E5b960285805C41736
     - pattern: "^(did:indy:.+)$"
       url: ${uniresolver_web_driver_url_did_indy:http://driver-did-indy:8080/}
