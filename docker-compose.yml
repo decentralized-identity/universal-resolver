@@ -193,13 +193,16 @@ services:
       - "8113:8080"
 
   driver-did-mst:
-    image: navinjoshimongoosetech/driver-did-mst:latest
+    image: ghoul62/uni-resolver-driver-did-mst:1.1.0
     ports:
       - "8086:8080"
     environment:
-      - MST_RPC_URL=${uniresolver_driver_did_mst_rpc_url:-https://testnetrpc.mstblockchain.com}
-      - MST_REGISTRY_ADDRESS=${uniresolver_driver_did_mst_registry_address:-0xCdceF2336831C45202dCd739BDcF3D0661E342c7}
-      - MST_CHAIN_ID=${uniresolver_driver_did_mst_chain_id:-4545}
+      - MST_RPC=${uniresolver_driver_did_mst_rpc:-https://mariorpc.mstblockchain.com}
+      - MST_CHAIN_ID=${uniresolver_driver_did_mst_chain_id:-4646}
+      - MST_DID_REGISTRY=${uniresolver_driver_did_mst_registry:-0x6381AFDbe28D591559E404ccA3e94CAfeeC81299}
+      - MST_TESTNET_RPC=${uniresolver_driver_did_mst_testnet_rpc:-https://testnetrpc.mstblockchain.com}
+      - MST_TESTNET_CHAIN_ID=${uniresolver_driver_did_mst_testnet_chain_id:-91562037}
+      - MST_TESTNET_DID_REGISTRY=${uniresolver_driver_did_mst_testnet_registry:-0xCdceF2336831C45202dCd739BDcF3D0661E342c7}
   
   driver-did-icon:
     image: amuyu/driver-did-icon:0.1.3
