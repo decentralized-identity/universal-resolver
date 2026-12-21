@@ -37,7 +37,6 @@ services:
       uniresolver_web_driver_url_did_io:
       uniresolver_web_driver_url_did_bba:
       uniresolver_web_driver_url_did_schema:
-      uniresolver_web_driver_url_did_ion:
       uniresolver_web_driver_url_did_ace:
       uniresolver_web_driver_url_did_gatc:
       uniresolver_web_driver_url_did_icon:
@@ -182,10 +181,6 @@ services:
     image: 51nodes/schema-registry-did-resolver:0.1.1
     ports:
       - "8110:8080"
-  driver-did-ion:
-    image: identityfoundation/driver-did-ion:v0.8.1
-    ports:
-      - "8111:8080"
   gataca-did-resolver-driver:
     container_name: gataca-did-resolver-driver
     image: ghcr.io/gataca-io/universal-resolver-driver/universal-resolver-driver:3.0.0
