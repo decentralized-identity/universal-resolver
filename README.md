@@ -21,7 +21,6 @@ You should then be able to resolve identifiers locally using simple `curl` reque
 
 	curl -X GET http://localhost:8080/1.0/identifiers/did:jwk:eyJraWQiOiJ1cm46aWV0ZjpwYXJhbXM6b2F1dGg6andrLXRodW1icHJpbnQ6c2hhLTI1NjpGZk1iek9qTW1RNGVmVDZrdndUSUpqZWxUcWpsMHhqRUlXUTJxb2JzUk1NIiwia3R5IjoiT0tQIiwiY3J2IjoiRWQyNTUxOSIsImFsZyI6IkVkRFNBIiwieCI6IkFOUmpIX3p4Y0tCeHNqUlBVdHpSYnA3RlNWTEtKWFE5QVBYOU1QMWo3azQifQ
 	curl -X GET http://localhost:8080/1.0/identifiers/did:dyne:demo:FFqGYxShyDGAHd4QyLY1KFCSGBb1mBP9sZebEyBM7JPi
-	curl -X GET http://localhost:8080/1.0/identifiers/did:sov:WRfXPg8dantKVubE3HX8pw
 	curl -X GET http://localhost:8080/1.0/identifiers/did:btcr:xz35-jznz-q6mr-7q6
 	curl -X GET http://localhost:8080/1.0/identifiers/did:v1:test:nym:z6Mkmpe2DyE4NsDiAb58d75hpi1BjqbH6wYMschUkjWDEEuR
 	curl -X GET http://localhost:8080/1.0/identifiers/did:key:z6Mkfriq1MqLBoPWecGoDLjguo1sB9brj6wT3qZ5BxkKpuP6
@@ -119,8 +118,8 @@ You should then be able to resolve identifiers locally using simple `curl` reque
 
 You can also use an "Accept" header to request the DID document in a specific representation, e.g.:
 
-	curl -H "Accept: application/did" https://dev.uniresolver.io/1.0/identifiers/did:sov:WRfXPg8dantKVubE3HX8pw
-	curl -H "Accept: application/did+cbor" https://dev.uniresolver.io/1.0/identifiers/did:sov:WRfXPg8dantKVubE3HX8pw
+	curl -H "Accept: application/did" https://dev.uniresolver.io/1.0/identifiers/did:indy:sovrin:WRfXPg8dantKVubE3HX8pw
+	curl -H "Accept: application/did+cbor" https://dev.uniresolver.io/1.0/identifiers/did:indy:sovrin:WRfXPg8dantKVubE3HX8pw
 
 If this doesn't work, see [Troubleshooting](/docs/troubleshooting.md).
 
@@ -137,7 +136,6 @@ Are you developing a DID method and Universal Resolver driver? Drivers are contr
 | Driver Name                                                                                                    | Driver Version | DID Method Spec Version                                                                                           | Docker Image or URL                                                                                                                                                | Description                                                                        |
 |----------------------------------------------------------------------------------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|
 | [did-btcr](https://github.com/decentralized-identity/uni-resolver-driver-did-btcr/)                            | 0.1-SNAPSHOT   | [0.1](https://w3c-ccg.github.io/didm-btcr)                                                                        | [universalresolver/driver-did-btcr](https://hub.docker.com/r/universalresolver/driver-did-btcr/)                                                                   | Bitcoin Reference                                                                  |
-| [did-sov](https://github.com/decentralized-identity/uni-resolver-driver-did-sov/)                              | 0.1-SNAPSHOT   | [0.1](https://sovrin-foundation.github.io/sovrin/spec/did-method-spec-template.html)                              | [universalresolver/driver-did-sov](https://hub.docker.com/r/universalresolver/driver-did-sov/)                                                                     | Sovrin public ledger                                                               |
 | [did-stack](https://github.com/decentralized-identity/uni-resolver-driver-did-stack/)                          | 0.1            | [1.0](https://github.com/blockstack/stacks-blockchain/blob/stacks-1.0/docs/blockstack-did-spec.md)                | [universalresolver/driver-did-stack](https://hub.docker.com/r/universalresolver/driver-did-stack/)                                                                 |                                                                                    |
 | [did-dom](https://github.com/decentralized-identity/uni-resolver-driver-did-dom/)                              | 0.1-SNAPSHOT   | (missing)                                                                                                         | [universalresolver/driver-did-dom](https://hub.docker.com/r/universalresolver/driver-did-dom/)                                                                     |                                                                                    |
 | [did-ethr](https://github.com/veramolabs/uport-did-driver)                                                     | 7.1.1          | [14.0.0](https://github.com/decentralized-identity/ethr-did-resolver/blob/master/doc/did-method-spec.md)          | [uport/uni-resolver-driver-did-uport](https://hub.docker.com/r/uport/uni-resolver-driver-did-uport/)                                                               | Ethereum addresses or secp256k1 publicKeys                                         |

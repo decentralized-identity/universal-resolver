@@ -22,19 +22,6 @@ uniresolver:
         - did:btcr:xz35-jznz-q9yu-ply
         - did:btcr:xkrn-xz7q-qsye-28p
         - did:btcr:x705-jznz-q3nl-srs
-    - pattern: "^(did:sov:(?:(?:\\w[-\\w]*(?::\\w[-\\w]*)*):)?(?:[1-9A-HJ-NP-Za-km-z]{21,22}))$"
-      url: ${uniresolver_web_driver_url_did_sov:http://driver-did-sov:8080/}
-      propertiesEndpoint: "true"
-      testIdentifiers:
-        - did:sov:WRfXPg8dantKVubE3HX8pw
-        - did:sov:test:6cgbu8ZPoWTnR5Rv5JcSMB
-        - did:sov:builder:VbPQNHsvoLZdaNU7fTBeFx
-        - did:sov:indicio:demo:KKyAeG7woJMV6MhhAREVKp
-      traits:
-        deactivatable: true
-        enumerable: true
-        historyAvailable: true
-        humanReadable: false
     - pattern: "^(did:mst:.+)$"
       url: ${uniresolver_web_driver_url_did_mst:http://driver-did-mst:8080/}
       testIdentifiers:

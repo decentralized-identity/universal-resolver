@@ -15,7 +15,6 @@ services:
       # set in application.yml.
       # See https://docs.docker.com/compose/compose-file/05-services/#environment
       uniresolver_web_driver_url_did_btcr:
-      uniresolver_web_driver_url_did_sov:
       uniresolver_web_driver_url_did_mst: http://driver-did-mst:8080/
       uniresolver_web_driver_url_did_indy:
       uniresolver_web_driver_url_did_v1_nym:
@@ -106,16 +105,6 @@ services:
       uniresolver_driver_did_btcr_rpcCertTestnet: ${uniresolver_driver_did_btcr_rpcCertTestnet}
     ports:
       - "8081:8080"
-  driver-did-sov:
-    image: universalresolver/driver-did-sov:latest
-    environment:
-      uniresolver_driver_did_sov_libIndyPath: ${uniresolver_driver_did_sov_libIndyPath}
-      uniresolver_driver_did_sov_poolConfigs: ${uniresolver_driver_did_sov_poolConfigs}
-      uniresolver_driver_did_sov_poolVersions: ${uniresolver_driver_did_sov_poolVersions}
-      uniresolver_driver_did_sov_walletNames: ${uniresolver_driver_did_sov_walletNames}
-      uniresolver_driver_did_sov_submitterDidSeeds: ${uniresolver_driver_did_sov_submitterDidSeeds}
-    ports:
-      - "8082:8080"
   uni-resolver-driver-did-uport:
     image: uport/uni-resolver-driver-did-uport:7.1.1
     ports:
