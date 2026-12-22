@@ -6,7 +6,7 @@ https://dev.uniresolver.io
 
 DIDs can be resolved by calling the resolver:
 
-https://dev.uniresolver.io/1.0/identifiers/did:btcr:xz35-jznz-q6mr-7q6
+https://dev.uniresolver.io/1.0/identifiers/did:indy:sovrin:WRfXPg8dantKVubE3HX8pw
 
 
 The software is automatically updated on every commit and PR on the master branch. See [CI-CD](/docs/continuous-integration-and-delivery.md) for more details

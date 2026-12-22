@@ -14,7 +14,6 @@ services:
       # don't define the variables and let uni-resolver-web container use its default
       # set in application.yml.
       # See https://docs.docker.com/compose/compose-file/05-services/#environment
-      uniresolver_web_driver_url_did_btcr:
       uniresolver_web_driver_url_did_mst: http://driver-did-mst:8080/
       uniresolver_web_driver_url_did_indy:
       uniresolver_web_driver_url_did_v1_nym:
@@ -95,16 +94,6 @@ services:
       uniresolver_web_driver_url_did_neuralkey:
       uniresolver_web_driver_url_did_cimd:
 
-  driver-did-btcr:
-    image: universalresolver/driver-did-btcr:latest
-    environment:
-      uniresolver_driver_did_btcr_bitcoinConnection: ${uniresolver_driver_did_btcr_bitcoinConnection}
-      uniresolver_driver_did_btcr_rpcUrlMainnet: ${uniresolver_driver_did_btcr_rpcUrlMainnet}
-      uniresolver_driver_did_btcr_rpcUrlTestnet: ${uniresolver_driver_did_btcr_rpcUrlTestnet}
-      uniresolver_driver_did_btcr_rpcCertMainnet: ${uniresolver_driver_did_btcr_rpcCertMainnet}
-      uniresolver_driver_did_btcr_rpcCertTestnet: ${uniresolver_driver_did_btcr_rpcCertTestnet}
-    ports:
-      - "8081:8080"
   uni-resolver-driver-did-uport:
     image: uport/uni-resolver-driver-did-uport:7.1.1
     ports:

@@ -242,7 +242,6 @@ paths:
                   type: string
                 description: The list of supported DID methods.
                 example:
-                  - btcr
                   - indy
                   - v1
                   - key
@@ -263,9 +262,6 @@ paths:
                 type: object
                 description: A map of test identifiers, grouped by DID method.
                 example:
-                  btcr:
-                    - did:btcr:xz35-jznz-q9yu-ply
-                    - did:btcr:xkrn-xz7q-qsye-28p
                   indy:
                     - did:indy:sovrin:WRfXPg8dantKVubE3HX8pw
   "/traits":

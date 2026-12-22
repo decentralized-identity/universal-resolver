@@ -15,13 +15,6 @@ spring:
 
 uniresolver:
   drivers:
-    - pattern: "^(did:btcr:.+)$"
-      url: ${uniresolver_web_driver_url_did_btcr:http://driver-did-btcr:8080/}
-      propertiesEndpoint: "true"
-      testIdentifiers:
-        - did:btcr:xz35-jznz-q9yu-ply
-        - did:btcr:xkrn-xz7q-qsye-28p
-        - did:btcr:x705-jznz-q3nl-srs
     - pattern: "^(did:mst:.+)$"
       url: ${uniresolver_web_driver_url_did_mst:http://driver-did-mst:8080/}
       testIdentifiers:
