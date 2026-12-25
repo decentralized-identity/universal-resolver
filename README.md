@@ -2,11 +2,22 @@
 
 # Universal Resolver
 
-The Universal Resolver resolves Decentralized Identifiers (DIDs) across many different DID methods, based on the [W3C DID Core 1.0](https://www.w3.org/TR/did-core/) and [DID Resolution](https://w3c-ccg.github.io/did-resolution/) specifications. It is a work item of the [DIF Identifiers&Discovery Working Group](https://github.com/decentralized-identity/identifiers-discovery/).
+The Universal Resolver resolves Decentralized Identifiers (DIDs) across many different DID methods, based on the [W3C DID Core 1.0](https://www.w3.org/TR/did-core/) and [DID Resolution](https://w3c-ccg.github.io/did-resolution/) specifications. It is a work item of the [DIF Identifiers&Discovery Working Group](https://github.com/decentralized-identity/identifiers-discovery/). To pass the DIF Recommended Methods requirements, DIDs methods must have a reliable resolution method. Creators of new DID methods are encouraged to contribute their open source code to the Universal Resolver repository. 
 
 See this [blog post](https://medium.com/decentralized-identity/a-universal-resolver-for-self-sovereign-identifiers-48e6b4a5cc3c) and this [webinar](https://ssimeetup.org/did-resolution-given-did-how-do-retrieve-document-markus-sabadello-webinar-13/) for an introduction.
 
-See https://dev.uniresolver.io/ for a DIF-hosted instance of the Universal Resolver that can be used for testing purposes. See [Docker Hub](https://hub.docker.com/u/universalresolver) for images.
+From November 2017 to  October 2026, DIF hosted an instance of the Universal Resolver as a public service. As of October 2026, DIF identified two commercial services that include free tiers, meaning that there is no need for DIF to host a resolver as a free service. Furthermore, we observed that implmenters of DID methods often prefer to stand up their own resolver based on this repository's code and based on the DID methods they will be using for their own service. 
+
+GoDiddy, by DanubeTech is the productionized reference implementation of the original Universal Resolver form-factor. 
+[GoDiddy's production front-end](https://godiddy.com/app/resolve) continues to run DanubeTech's foundational reference implementation of the specification they donated to DIF and managed here. It is comprised of a workhorse Java router and docker containers per method to support the widest possible range of resolution designs.
+
+
+ThisDID, by GoPlausible, Edge-worker-optimized and proxy-fallback wrapper around DIF's NPM-based resolver engine
+  
+[ThisDID.com](https://thisdid.com/) is a more recent re-architecting of the Veramo-project-maintained [TypeScript/NPM reference implementation](
+https://github.com/decentralized-identity/did-resolver
+). It uses an edge-worker deployment to route and proxy resolution to optimize for low latency and operational cost for methods which have been packaged as NPM packages, and has a "fallback" to proxied resolution everywhere else, load-balancing (and ranking) where multiple backends support these non-NPM resolution drivers.
+
 
 ## Quick Start
 
