@@ -93,6 +93,7 @@ services:
       uniresolver_web_driver_url_did_moltrust:
       uniresolver_web_driver_url_did_neuralkey:
       uniresolver_web_driver_url_did_cimd:
+      uniresolver_web_driver_url_did_jmdt:
 
   uni-resolver-driver-did-uport:
     image: uport/uni-resolver-driver-did-uport:7.1.1
@@ -378,10 +379,13 @@ services:
       NODE_1_PATTERN: ${uniresolver_driver_did_quarkid_node_pattern} #did:quarkid
       NODE_1_BEHAVIOR: ${uniresolver_driver_did_quarkid_node_behavior} #1
       UV_THREADPOOL_SIZE: ${uniresolver_driver_did_quarkid_node_threadpool_size} #240000
-  driver-did-zkjm:
-    image: saishibu38380/uni-resolver-driver-zkjm:v1.0.0
+  driver-did-jmdt:
+    image: ghcr.io/jupitermetalabs/uni-resolver-driver-did-jmdt:0.1.0
     ports:
       - "8081:8080"
+    environment:
+      JMDT_RPC_URL: ${uniresolver_driver_did_jmdt_rpc_url}
+      JMDT_CHAIN_ID: ${uniresolver_driver_did_jmdt_chain_id}
   driver-did-cndid:
     image: teleinfo/driver-did-cndid:v1.0.0
     ports:
