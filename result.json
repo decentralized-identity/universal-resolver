@@ -5,8 +5,8 @@
       {
         "did:mst:0x0a4A55f9899f5Ec4e48892e0202A1A5bcEd5fD0E": {
           "valid": false,
-          "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.583722503,
+          "error": "Uniresolver cannot resolve did:mst:0x0a4A55f9899f5Ec4e48892e0202A1A5bcEd5fD0E",
+          "duration": 2.756228397,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -14,8 +14,8 @@
       {
         "did:mst:testnet:0x3b0BC51Ab9De1e5B7B6E34E5b960285805C41736": {
           "valid": false,
-          "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.461466005,
+          "error": "Uniresolver cannot resolve did:mst:testnet:0x3b0BC51Ab9De1e5B7B6E34E5b960285805C41736",
+          "duration": 2.760650204,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -23,40 +23,34 @@
     ]
   },
   "did:indy": {
-    "status": "no response",
+    "status": "partially compliant",
     "identifiers": [
       {
         "did:indy:sovrin:WRfXPg8dantKVubE3HX8pw": {
-          "valid": false,
-          "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.439413295,
-          "valid_json-schema": false,
-          "valid_jsonld": false
+          "valid": true,
+          "valid_shacl": true,
+          "valid_json-schema": true,
+          "valid_jsonld": true,
+          "duration": 7.333647942
         }
       },
       {
         "did:indy:sovrin:test:6cgbu8ZPoWTnR5Rv5JcSMB": {
-          "valid": false,
-          "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.35593711,
-          "valid_json-schema": false,
-          "valid_jsonld": false
+          "error": "no response",
+          "duration": 63.482691785
         }
       },
       {
         "did:indy:sovrin:builder:VbPQNHsvoLZdaNU7fTBeFx": {
-          "valid": false,
-          "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.332250956,
-          "valid_json-schema": false,
-          "valid_jsonld": false
+          "error": "no response",
+          "duration": 32.785268849
         }
       },
       {
         "did:indy:indicio:demo:KKyAeG7woJMV6MhhAREVKp": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.267883141,
+          "duration": 22.554513414,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -65,7 +59,7 @@
         "did:indy:nxd:LLDnZr8iaYM3F77pUWXnVX": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.580450845,
+          "duration": 1.740421052,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -79,7 +73,7 @@
         "did:v1:nym:z6Mkmpe2DyE4NsDiAb58d75hpi1BjqbH6wYMschUkjWDEEuR": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.680936988,
+          "duration": 1.717208035,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -88,7 +82,7 @@
         "did:v1:test:nym:z6MkgF4uJbLMoUin2uKaBf4Jb1F7SHzuALE8Ldq8FPPpHE9t": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.316153956,
+          "duration": 1.587159429,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -97,7 +91,7 @@
         "did:v1:test:nym:z6MkmWLiAt5FtfwgFJwMDGS1GiFn1KpUXsd7bn1v2hLyXvud": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.506556503,
+          "duration": 1.599646692,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -111,7 +105,7 @@
         "did:stack:v0:16EMaNw3pkn3v6f2BgnSSs53zAKH4Q8YJg-0": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.970519745,
+          "duration": 1.453560898,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -127,7 +121,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 4.820537259
+          "duration": 4.200064142
         }
       },
       {
@@ -143,7 +137,7 @@
               "error": "there must be at least one 'type' in 'service'"
             }
           ],
-          "duration": 3.502745121,
+          "duration": 2.252654611,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -159,7 +153,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 3.286028675
+          "duration": 2.328033536
         }
       },
       {
@@ -168,7 +162,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 3.477555572
+          "duration": 2.748543278
         }
       },
       {
@@ -177,7 +171,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 2.034574521
+          "duration": 1.64109432
         }
       },
       {
@@ -186,7 +180,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 3.09651235
+          "duration": 2.978920946
         }
       },
       {
@@ -195,7 +189,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 2.703959744
+          "duration": 2.10033808
         }
       }
     ]
@@ -207,7 +201,7 @@
         "did:ens:vitalik.eth": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.176160669,
+          "duration": 1.477344481,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -221,7 +215,7 @@
         "did:peer:2.Ez6LSghwSE437wnDE1pt3X6hVDUQzSjsHzinpX3XFvMjRAm7y.Vz6Mkhh1e5CEYYq6JBUcTZ6Cp2ranCWRrv7Yax3Le4N59R6dd.SeyJ0IjoiZG0iLCJzIjoiaHR0cHM6Ly9hbGljZS5kaWQuZm1ncC5hcHAvIiwiciI6W10sImEiOlsiZGlkY29tbS92MiJdfQ": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.789228986,
+          "duration": 1.458409109,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -230,7 +224,7 @@
         "did:peer:2.Ez6LSpSrLxbAhg2SHwKk7kwpsH7DM7QjFS5iK6qP87eViohud.Vz6MkqRYqQiSgvZQdnBytw86Qbs2ZWUkGv22od935YF4s8M7V.SeyJ0IjoiZG0iLCJzIjoiaHR0cHM6Ly9leGFtcGxlLmNvbS9lbmRwb2ludDEiLCJyIjpbImRpZDpleGFtcGxlOnNvbWVtZWRpYXRvciNzb21la2V5MSJdLCJhIjpbImRpZGNvbW0vdjIiLCJkaWRjb21tL2FpcDI7ZW52PXJmYzU4NyJdfQ": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.122022412,
+          "duration": 1.495068641,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -244,7 +238,7 @@
         "did:eosio:eos:eoscanadacom": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.084410179,
+          "duration": 1.588711591,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -253,7 +247,7 @@
         "did:eosio:4667b205c6838ef70ff7988f6e8257e8be0e1284a2f59699054a018f743b1d11:caleosblocks": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.910200847,
+          "duration": 1.449470742,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -267,7 +261,7 @@
         "did:jolo:e76fb4b4900e43891f613066b9afca366c6d22f7d87fc9f78a91515be24dfb21": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.739924897,
+          "duration": 1.488566029,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -281,7 +275,7 @@
         "did:hcr:0f674e7e-4b49-4898-85f6-96176c1e30de": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.747788931,
+          "duration": 1.447359163,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -295,7 +289,7 @@
         "did:elem:ropsten:EiCtwD11AV9e1oISQRHnMJsBC3OBdYDmx8xeKeASrKaw6A": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.775520029,
+          "duration": 1.450930401,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -309,7 +303,7 @@
         "did:github:gjgd": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.76737141,
+          "duration": 1.448024271,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -323,7 +317,7 @@
         "did:ccp:ceNobbK6Me9F5zwyE3MKY88QZLw": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.925423993,
+          "duration": 1.42703851,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -332,7 +326,7 @@
         "did:ccp:3CzQLF3qfFVQ1CjGVzVRZaFXrjAd": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.73532052,
+          "duration": 1.43433492,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -346,7 +340,7 @@
         "did:ont:AN5g6gz9EoQ3sCNu7514GEghZurrktCMiH": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.775905874,
+          "duration": 1.422496888,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -360,7 +354,7 @@
         "did:kilt:4rNTX3ihuxyWkB7wG3oLgUWSBLa2gva1NBKJsBFm7jJZUYfc": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.770960445,
+          "duration": 1.457549508,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -369,7 +363,7 @@
         "did:kilt:light:004pqDzaWi3w7TzYzGnQDyrasK6UnyNnW6JQvWRrq6r8HzNNGy": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.759981858,
+          "duration": 1.450961093,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -378,7 +372,7 @@
         "did:kilt:light:004pqDzaWi3w7TzYzGnQDyrasK6UnyNnW6JQvWRrq6r8HzNNGy:z15dZSRuzEPTFnBErPxqJie4CmmQH1gYKSQYxmwW5Qhgz5Sr7EYJA3J65KoC5YbgF3NGoBsTY2v6zwj1uDnZzgXzLy8R72Fhjmp8ujY81y2AJc8uQ6s2pVbAMZ6bnvaZ3GVe8bMjY5MiKFySS27qRi": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.746227697,
+          "duration": 1.447634369,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -392,7 +386,7 @@
         "did:factom:testnet:6aa7d4afe4932885b5b6e93accb5f4f6c14bd1827733e05e3324ae392c0b2764": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.815119048,
+          "duration": 1.457242984,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -401,7 +395,7 @@
         "did:factom:testnet:c2d5aa15943c93db313f140e7ed87ec9891d02acbde748932db583aa3080af08": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.796214049,
+          "duration": 1.485463034,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -415,7 +409,7 @@
         "did:finger:NTU1NGUwN2QtNjEyOC00ODA0LWExNWYtOTlhNGQ1NTc5NDc5": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.740528662,
+          "duration": 1.444009033,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -424,7 +418,7 @@
         "did:finger:MWY0YzgyMjQtMzNkYy00ZjY5LTg3NDgtZWQ3NWM3Mzc4ZjJm": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.767639814,
+          "duration": 1.485028882,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -438,7 +432,7 @@
         "did:io:0x476c81C27036D05cB5ebfe30ae58C23351a61C4A": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.769197975,
+          "duration": 1.529200475,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -452,7 +446,7 @@
         "did:bba:t:45e6df15dc0a7d91dcccd24fda3b52c3983a214fb0eed0938321c11ec99403cf": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.785184419,
+          "duration": 1.460574583,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -461,7 +455,7 @@
         "did:bba:47ef0798566073ea302b8178943aaa83f227614d6f36a4d2bcd92993bbed6044": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.721350586,
+          "duration": 1.520455069,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -475,7 +469,7 @@
         "did:schema:public-ipfs:json-schema:Qma2beXKwZeiUXcaRaQKwbBV1TqyiJnsMTYExUTdQue43J": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.757920533,
+          "duration": 1.462318028,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -484,7 +478,7 @@
         "did:schema:evan-ipfs:json-schema:Qma2beXKwZeiUXcaRaQKwbBV1TqyiJnsMTYExUTdQue43J": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.77467183,
+          "duration": 1.449005438,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -498,7 +492,7 @@
         "did:gatc:2xtSori9UQZdTqzxrkp7zqKM4Kj5B4C7": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.763155902,
+          "duration": 1.460444341,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -507,7 +501,7 @@
         "did:gatc:acYseLtTEVeqF8oBhJEejbCVHJ8auVupaRuo6gw4hmXjcc77uCKqyM3imEJH": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.724617841,
+          "duration": 1.451888416,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -516,7 +510,7 @@
         "did:gatc:32MxGGj4gpCEWMiKjPtCqsrbg9JF9Kn4": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.774647367,
+          "duration": 1.422445772,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -525,7 +519,7 @@
         "did:gatc:25sPfKCaYnzV6f8ckJeqyqNcpsbeBPBS": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.780031998,
+          "duration": 1.443962096,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -539,7 +533,7 @@
         "did:icon:01:64aa0a2a479cb47afbf2d18d6f9f216bcdcbecdda27ccba3": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.749915284,
+          "duration": 1.443037491,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -553,7 +547,7 @@
         "did:vaa:3wJVWDQWtDFx27FqvSqyo5xsTsxC": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.766377835,
+          "duration": 1.451299198,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -567,7 +561,7 @@
         "did:unisot:test:n1aAmTXAg4o44Z9k8YCQncEY91r3TV7WU4": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.758228658,
+          "duration": 1.429753248,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -581,7 +575,7 @@
         "did:sol:devnet:2eK2DKs6vdzTEoj842Gfcs6DdtffPpw1iF6JbzQL4TuK": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.77853928,
+          "duration": 1.458083329,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -595,7 +589,7 @@
         "did:aip:eip155:5042002:0x8004a818bfb912233c491871b3d84c89a494bd9e:892271": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.765604096,
+          "duration": 1.497720034,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -604,7 +598,7 @@
         "did:aip:eip155:5042002:0x8004a818bfb912233c491871b3d84c89a494bd9e:892272": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.775569053,
+          "duration": 1.453314242,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -618,7 +612,7 @@
         "did:lit:AEZ87t1bi5bRxmVh3ksMUi": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.76366207,
+          "duration": 1.477900449,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -632,7 +626,7 @@
         "did:ebsi:zjUnExsyyweQ9p4cy3nvrVc": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.78481002,
+          "duration": 1.472454454,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -641,7 +635,7 @@
         "did:ebsi:z24q53pA3pjcnoukP6fD5jXt": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.759141653,
+          "duration": 1.433635899,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -655,7 +649,7 @@
         "did:emtrust:0x242a5ac36676462bd58a": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.777718841,
+          "duration": 1.437784411,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -669,7 +663,7 @@
         "did:meta:0000000000000000000000000000000000000000000000000000000000005e65": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.781846678,
+          "duration": 1.493189775,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -685,7 +679,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 2.088470854
+          "duration": 1.903749153
         }
       }
     ]
@@ -699,7 +693,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.813317859
+          "duration": 1.551693364
         }
       },
       {
@@ -708,7 +702,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.835821184
+          "duration": 1.595867751
         }
       },
       {
@@ -717,7 +711,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.957720485
+          "duration": 1.716254613
         }
       },
       {
@@ -726,7 +720,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.921098399
+          "duration": 1.577538988
         }
       },
       {
@@ -735,7 +729,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.838350956
+          "duration": 2.068557528
         }
       },
       {
@@ -744,7 +738,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.886407476
+          "duration": 1.469916941
         }
       },
       {
@@ -753,7 +747,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.826089226
+          "duration": 1.604738362
         }
       },
       {
@@ -762,7 +756,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.781339906
+          "duration": 1.474692032
         }
       },
       {
@@ -771,7 +765,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.810108484
+          "duration": 1.549176459
         }
       }
     ]
@@ -785,7 +779,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.853348622
+          "duration": 1.603198295
         }
       }
     ]
@@ -797,7 +791,7 @@
         "did:orb:hl:uEiBuxTFn4L_Hn8KsOWo8e9kqWP38MThBaToB_5yV3c5QTg:uoQ-BeEJpcGZzOi8vYmFma3JlaWRveXV5d3B5Zjd5NnA0Zmxiem5pNmh4d2prbGQ2N3ltanlpZnV0dWFwN3RzazUzdHNxank:EiD_igS1OSEftg5BGfisJGOS1rgcx5AkQhX0h1B4dHTUYA": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.781424006,
+          "duration": 1.468027052,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -813,7 +807,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 3.6068302
+          "duration": 3.293071523
         }
       },
       {
@@ -822,7 +816,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 3.183403004
+          "duration": 3.006725324
         }
       }
     ]
@@ -834,7 +828,7 @@
         "did:moncon:z6MkfrVYbLejh9Hv7Qmx4B2P681wBfPFkcHkbUCkgk1Q8LoA": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.724038762,
+          "duration": 1.451365507,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -848,7 +842,7 @@
         "did:dock:5CxUdCGtopZEJhdv6kfLBZ22PMZX7UK8mdcHbTVw2nw6MVZH": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.75332447,
+          "duration": 1.490423974,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -857,7 +851,7 @@
         "did:dock:5CDsD8HZa6TeSfgmMcxAkbSXYWeob4jFQmtU6sxr4XWTZzUA": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.769471344,
+          "duration": 1.476521234,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -871,7 +865,7 @@
         "did:dns:danubetech.com": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.759852805,
+          "duration": 1.473733677,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -885,7 +879,7 @@
         "did:everscale:47325e80e3cef5922d3a3583ae5c405ded7bda781cb069f2bc932a6c3d6ec62e": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.738318642,
+          "duration": 1.447576099,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -894,7 +888,7 @@
         "did:everscale:mainnet:47325e80e3cef5922d3a3583ae5c405ded7bda781cb069f2bc932a6c3d6ec62e": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.764959016,
+          "duration": 1.47845064,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -903,7 +897,7 @@
         "did:everscale:testnet:d760f69f830dfa0668f2e7923392217589ec8d62dcb90f2c06656665dba7fb4d": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.779548481,
+          "duration": 1.452774693,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -917,7 +911,7 @@
         "did:ala:quor:redT:706b3e4611a855b8b1267c4e9f0c77124af003fe": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.763459822,
+          "duration": 1.459473345,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -926,7 +920,7 @@
         "did:ala:quor:redT:3729a1872356dd5c5ac377c85d539fe63cb561d8": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.764723887,
+          "duration": 1.519910287,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -935,7 +929,7 @@
         "did:ala:quor:redT:ec27f358fd0d11d8934ceb51305622ae79b6ad15": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.7394426,
+          "duration": 1.806199561,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -949,7 +943,7 @@
         "did:cheqd:mainnet:Ps1ysXP2Ae6GBfxNhNQNKN": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.787990355,
+          "duration": 2.247491583,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -958,7 +952,7 @@
         "did:cheqd:testnet:55dbc8bf-fba3-4117-855c-1e0dc1d3bb47": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.794777299,
+          "duration": 2.061902322,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -972,7 +966,7 @@
         "did:com:1l6zglh8pvcrjtahsvds2qmfpn0hv83vn8f9cf3": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.789479027,
+          "duration": 1.972533859,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -981,7 +975,7 @@
         "did:com:17rhmdzlv0zjuahw4mvpfhf3u5tuwyjhr4m06dr": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.740480023,
+          "duration": 1.894690551,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -995,7 +989,7 @@
         "did:dyne:sandbox.test:JBdcDrTMkEuR8A2QnMQLRDXBL82AKxTpuHkxhmzgdkVH": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.761846417,
+          "duration": 1.76598167,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1004,7 +998,7 @@
         "did:dyne:demo_A:DBzNYB3ft2ncfeGaVV8aR5x95tU5hKUqGLYpDJifEVwu": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.752845135,
+          "duration": 1.623441335,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1013,7 +1007,7 @@
         "did:dyne:demo:2r1FxbRA1EyfgeXh9TgEYT5RfkbMFUwLEmbYqeBajNbp": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.773087712,
+          "duration": 1.747862776,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1022,7 +1016,7 @@
         "did:dyne:demo:FFqGYxShyDGAHd4QyLY1KFCSGBb1mBP9sZebEyBM7JPi": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.758571398,
+          "duration": 1.462541452,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1038,7 +1032,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.837969409
+          "duration": 1.692325989
         }
       },
       {
@@ -1047,7 +1041,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 1.792288398
+          "duration": 2.048023948
         }
       }
     ]
@@ -1059,7 +1053,7 @@
         "did:kscirc:k7745fAnbFGBeECS7xTDkowVXZZxEvMhpfbcQjaLYSiyed5du9MJ": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.763630017,
+          "duration": 1.44460598,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1068,7 +1062,7 @@
         "did:kscirc:k2f2PhnVHabRenKbaKfLMyuxRU94S1HfAwsR2dMHxTqVeEzmPxsd": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.75037831,
+          "duration": 1.584705842,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1082,7 +1076,7 @@
         "did:iscc:meigkv5n6ntvf4ab": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.77324309,
+          "duration": 1.467359723,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1096,7 +1090,7 @@
         "did:ev:bmM8apgHQD8cPbwNsMSJKqkYRCDYhkK55uxR9": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.753153223,
+          "duration": 1.456315946,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1105,7 +1099,7 @@
         "did:ev:bmM8MpeJAGF2ky7YUnwgJGKxyHdCL6DGAUmEW": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.790229931,
+          "duration": 1.429606939,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1119,7 +1113,7 @@
         "did:iid:3QUs61mk7a9CdCpckriQbA5emw8pubj6RMtHXP6gD66YbcungS6w2sa": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.742175717,
+          "duration": 1.456389802,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1133,7 +1127,7 @@
         "did:evan:0x7df25c5090b5361562ef30b3c30ddcde0ac59dd4": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.757469191,
+          "duration": 1.447398142,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1147,7 +1141,7 @@
         "did:bid:ef214PmkhKndUcArDQPgD5J4fFVwqJFPt": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.777651236,
+          "duration": 1.45333298,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1161,7 +1155,7 @@
         "did:pdc:8801:0xf47b66bc0d9b7c73f9ff27bf1f49a2b69dc167fc": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.743326654,
+          "duration": 1.468535782,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1175,7 +1169,7 @@
         "did:tys:4B4AbVzzcJSnCZsdX4VaKyQgHRnC": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.754269465,
+          "duration": 1.449646831,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1189,7 +1183,7 @@
         "did:plc:yk4dd2qkboz2yv6tpubpc6co": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.770373654,
+          "duration": 1.606058588,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1198,7 +1192,7 @@
         "did:plc:44ybard66vv44zksje25o7dz": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.757752151,
+          "duration": 1.454642231,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1212,7 +1206,7 @@
         "did:evrc:issuer:polygon:62eeb90e-eee4-4d31-8927-1075e82b2a74": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.772118457,
+          "duration": 1.453961093,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1226,7 +1220,7 @@
         "did:keri:EKYGGh-FtAphGmSZbsuBs_t4qpsjYJ2ZqvMKluq9OxmP": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.736203997,
+          "duration": 1.467360674,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1240,7 +1234,7 @@
         "did:webs:peacekeeper.github.io:did-webs-iiw37-tutorial:EKYGGh-FtAphGmSZbsuBs_t4qpsjYJ2ZqvMKluq9OxmP": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.761664595,
+          "duration": 1.441026495,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1254,7 +1248,7 @@
         "did:algo:mainnet:app:1845671812:da490f2d15a625459bf970a3d55e1a646dfd3a956d011546e953e945d39fdada": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.767959557,
+          "duration": 1.476502952,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1263,7 +1257,7 @@
         "did:algo:app:1845671812:da490f2d15a625459bf970a3d55e1a646dfd3a956d011546e953e945d39fdada": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.788359159,
+          "duration": 1.451049657,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1277,7 +1271,7 @@
         "did:itn:PA7xLNkMAqzzrDp4UBnrZm": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.719128797,
+          "duration": 1.462233327,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1286,7 +1280,7 @@
         "did:itn:EzfteTXcoHXh5W1PURHrS3": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.764430078,
+          "duration": 1.437560942,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1300,7 +1294,7 @@
         "did:iota:0xf4d6f08f5a1b80dd578da7dc1b49c886d580acd4cf7d48119dfeb82b538ad88a": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.749324954,
+          "duration": 1.430538652,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1314,7 +1308,7 @@
         "did:prism:c36cd59bbc62dee1925e1343a8fed051416e417116d6169d060746f1e6816cd4": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.751262259,
+          "duration": 1.436878208,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1323,7 +1317,7 @@
         "did:prism:0d8481c41b654794f02922601f84811763c655dcfc376acf841eb996846d5e68": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.727063609,
+          "duration": 1.450706111,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1332,7 +1326,7 @@
         "did:prism:52e163e8e53466b808e53df870bccd0a066aa4d05af9b689f5c73edcbe23d625": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.772379159,
+          "duration": 1.44900326,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1348,7 +1342,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 3.346565309
+          "duration": 3.232834877
         }
       },
       {
@@ -1357,7 +1351,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 3.190598489
+          "duration": 2.594793046
         }
       }
     ]
@@ -1369,7 +1363,7 @@
         "did:quarkid:EiA9SoiWkqduxPJcVk3UVoUGWm3WL2S6mox3qH3AWVCwMQ": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.764987376,
+          "duration": 1.453178846,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1383,7 +1377,7 @@
         "did:zkjm:mainnet:d90e52b36a2e2306dc873ec0f7a94351": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.741354357,
+          "duration": 1.441674633,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1397,7 +1391,7 @@
         "did:iden3:polygon:amoy:xC8VZLUUfo5p9DWUawReh7QSstmYN6zR7qsQhQCsw": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.796898478,
+          "duration": 1.473137601,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1411,7 +1405,7 @@
         "did:cndid:sf24eYrmwXt6nx4fig3XJm7n9UP6PNRJ3": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.760383304,
+          "duration": 1.453498074,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1425,7 +1419,7 @@
         "did:btcr2:k1q5ppmnfjqp0qe5klmnll9tazz9jd5ds43x5xfsr3hu9jdgaldu0d3jgs0vj4r": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.758100738,
+          "duration": 1.446104871,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1439,7 +1433,7 @@
         "did:tgrid:trustgrid:dev:QjA1qdXKmxzgK4u8mFoBpF": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.757882614,
+          "duration": 1.44047977,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1453,7 +1447,7 @@
         "did:near:CF5RiJYh4EVmEt8UADTjoP3XaZo1NPWxv6w5TmkLqjpR": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.774228438,
+          "duration": 1.465894187,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1462,7 +1456,7 @@
         "did:near:alice.testnet": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.775325828,
+          "duration": 1.459538613,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1471,7 +1465,7 @@
         "did:near:alice.near": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.958272249,
+          "duration": 1.46064993,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1485,7 +1479,7 @@
         "did:empe:02bbae4a3c51a3134d0aa4bfe1e7ed19c6debe84": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.440021806,
+          "duration": 1.459167279,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1499,7 +1493,7 @@
         "did:bsv:adaf8c37db395b05bde08ddfb47eb898108dcdef8cf8dac3d9d1bc587d57828e": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.380866027,
+          "duration": 1.441783868,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1508,7 +1502,7 @@
         "did:bsv:49e48f452457524f036a3f386388500a6256a9fd21e0e003295bbf3a0455baab": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.338672812,
+          "duration": 1.447636759,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1522,7 +1516,7 @@
         "did:andorra:NRTAD-710646J": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.17224428,
+          "duration": 1.444130581,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1531,7 +1525,7 @@
         "did:andorra:NRTAD-059888N_ISS": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.303876119,
+          "duration": 1.461334512,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1540,7 +1534,7 @@
         "did:andorra:NRTAD-059888N_SP": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.736711126,
+          "duration": 1.434252394,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1556,7 +1550,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": true,
-          "duration": 3.550743807
+          "duration": 3.222467878
         }
       },
       {
@@ -1565,7 +1559,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 2.44718216
+          "duration": 2.070153489
         }
       }
     ]
@@ -1577,7 +1571,7 @@
         "did:bluchain:issuer:9scF2JkUWfgcXhCdnn4QtBDkLFk5y4q5RD7316y8jEjR": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 2.736490608,
+          "duration": 1.447267109,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1586,7 +1580,7 @@
         "did:bluchain:badge:5aoCyvG4c4A15hZxSbzoAYhnWBH2Hfqzhrh1d3w5KYHo": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.9022534,
+          "duration": 1.43881476,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1595,7 +1589,7 @@
         "did:bluchain:certificate:8x9ufHvHg41Xvmu1F8aZdvoxn9CwHiRSqTGjpqzr6fEk": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.953065954,
+          "duration": 1.434786175,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1609,7 +1603,7 @@
         "did:nda:0x8c05abb015f5778ddeb0d0fa236fb8950f7bb637": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.749207661,
+          "duration": 1.484415039,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1623,7 +1617,7 @@
         "did:art:hkust:0x471feeca903f59d2c196c710b9ac8de3d6fa985be65447fc54365c8557d6a955": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.89530213,
+          "duration": 1.46866995,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1637,7 +1631,7 @@
         "did:nfd:nfdomains.algo": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.757606755,
+          "duration": 1.440684864,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1646,7 +1640,7 @@
         "did:nfd:algorand.algo": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.945104871,
+          "duration": 1.467665284,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1660,7 +1654,7 @@
         "did:soul:QmeKbb939PNWbaNADTtCH1SLmYxTdvqRA4qQBcjr26PTim": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.727085943,
+          "duration": 1.45561753,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1669,7 +1663,7 @@
         "did:soul:QmaE6tPuojwURBPbPWc2D87fxzK6ZQQzJ3eREp6kEBSWBn": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.756985082,
+          "duration": 1.468917062,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1678,7 +1672,7 @@
         "did:soul:QmZ1V5ScPXguf62q4S8P2L4kZgjVsCGAkXanYrGyqVPpKW": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.74719145,
+          "duration": 1.482841935,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1694,7 +1688,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 2.074222023
+          "duration": 1.853956553
         }
       },
       {
@@ -1703,7 +1697,7 @@
           "valid_shacl": true,
           "valid_json-schema": true,
           "valid_jsonld": false,
-          "duration": 1.787643218
+          "duration": 1.475560945
         }
       }
     ]
@@ -1724,7 +1718,7 @@
               "error": "add 'https://w3id.org/security/suites/secp256k1-2019'"
             }
           ],
-          "duration": 3.746407762,
+          "duration": 3.500298452,
           "valid_json-schema": true,
           "valid_jsonld": false
         }
@@ -1738,7 +1732,7 @@
               "error": "add 'https://w3id.org/security/suites/secp256k1-2019'"
             }
           ],
-          "duration": 2.182236154,
+          "duration": 1.944708749,
           "valid_json-schema": true,
           "valid_jsonld": false
         }
@@ -1752,7 +1746,7 @@
         "did:omn:opendid:mainnet:b3BlbmRpZC1ta2xlZQ": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.783814202,
+          "duration": 1.453762554,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1766,7 +1760,7 @@
         "did:uuid:00000000-0001-8200-8002-341632100000": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.775952867,
+          "duration": 1.456276483,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1780,7 +1774,7 @@
         "did:ixo:ixo1rl9vhhxg0t7ywlh953gtthphg889v7d3e2gx7k": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.777817392,
+          "duration": 1.441529899,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1789,7 +1783,7 @@
         "did:ixo:entity:00046b59059562e773694ea495bc1b23": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.785134277,
+          "duration": 1.466677269,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1803,7 +1797,7 @@
         "did:stellar:testnet:32dhec37woze2mkfpnorosw5ma": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.759355296,
+          "duration": 1.479834749,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1812,7 +1806,7 @@
         "did:stellar:mainnet:6wr5l6d33bwa32olkiwret35yu": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.816633079,
+          "duration": 1.451176562,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1826,7 +1820,7 @@
         "did:definitiveid:bV9echGYLPYWPYgGNwRbHo": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.773393363,
+          "duration": 1.458045659,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1835,7 +1829,7 @@
         "did:definitiveid:x9Kmtiaq1i5qt5QsaWKvCU": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.914288014,
+          "duration": 1.465004456,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1844,7 +1838,7 @@
         "did:definitiveid:zZCKYq5d7LkuUT5357WhmS": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.742627653,
+          "duration": 1.458829128,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1858,7 +1852,7 @@
         "did:xny:0d186d7c-165a-e0dc-f500-01f610cf3c08": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.767401292,
+          "duration": 1.438794898,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1867,7 +1861,7 @@
         "did:xny:e44c542d-ae34-ff1a-ccad-6202fa680ebd": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.821848979,
+          "duration": 1.447980422,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1881,7 +1875,7 @@
         "did:moltrust:d34ed796a4dc4698": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.75098908,
+          "duration": 1.478688081,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1895,7 +1889,7 @@
         "did:cimd:shlee1223.github.io:did-cimd-examples:client.json": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.746083396,
+          "duration": 1.456780855,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1904,7 +1898,7 @@
         "did:cimd:shlee1223.github.io:did-cimd-examples:client-inline.json": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.753692805,
+          "duration": 1.441491378,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1918,7 +1912,7 @@
         "did:neuralkey:z6MkwAkLNUmKBRha3s2NzRWFFsDSXJ2QF44w9AT4CmSBuU41": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.773552763,
+          "duration": 1.432792418,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1927,7 +1921,7 @@
         "did:neuralkey:did-neuralsh.serveblog.net": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.772308865,
+          "duration": 1.440236401,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
@@ -1941,7 +1935,7 @@
         "did:content:zQmbnKX58u9eGUuDCDjKxCaG48Xr375dvf81vdGZqz31ze4": {
           "valid": false,
           "error": "Universal Resolver request limit reached, please try again later",
-          "duration": 1.772613225,
+          "duration": 1.44524792,
           "valid_json-schema": false,
           "valid_jsonld": false
         }
